@@ -1,0 +1,316 @@
+* {
+    box-sizing: border-box
+}
+
+html {
+    scroll-behavior: smooth
+}
+
+body {
+    margin: 0;
+    background: #071321;
+    color: #eaf4ff;
+    font: 16px/1.6 system-ui, sans-serif
+}
+
+a {
+    color: #69d9ff
+}
+
+aside {
+    position: fixed;
+    width: 235px;
+    inset: 0 auto 0 0;
+    background: #081c30;
+    border-right: 1px solid #2873aa;
+    padding: 22px;
+    overflow: auto
+}
+
+aside img {
+    width: 100%;
+    border-radius: 8px
+}
+
+nav a {
+    display: block;
+    text-decoration: none;
+    padding: 12px 8px;
+    border-bottom: 1px solid #24425e;
+    color: #eaf4ff
+}
+
+nav a:hover,
+nav a:focus {
+    background: #0758b8
+}
+
+main {
+    margin-left: 235px;
+    padding: 28px;
+    max-width: 1800px
+}
+
+header {
+    border-bottom: 3px solid #00baff;
+    padding: 12px 0 24px;
+    background: linear-gradient(120deg, #071321, #102d4d)
+}
+
+.eyebrow {
+    color: #ffce27;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 13px
+}
+
+h1 {
+    font-size: clamp(32px, 4vw, 58px);
+    line-height: 1.08;
+    margin: 8px 0
+}
+
+h2 {
+    font-size: 28px;
+    border-left: 5px solid #00baff;
+    padding-left: 14px
+}
+
+h3 {
+    color: #91ddff;
+    margin-top: 0
+}
+
+section {
+    scroll-margin-top: 20px;
+    margin: 36px 0
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: minmax(120px, .65fr) 1.3fr 1.5fr;
+    gap: 18px;
+    align-items: center
+}
+
+.avatar {
+    width: 100%;
+    max-height: 420px;
+    object-fit: contain
+}
+
+.panel,
+.card {
+    background: linear-gradient(145deg, #102a44, #0b1c30);
+    border: 1px solid #2977a8;
+    border-radius: 12px;
+    padding: 20px
+}
+
+.vet {
+    background: linear-gradient(145deg, #07555b, #102b39);
+    border-color: #35c5bb
+}
+
+.vet img {
+    width: 100%;
+    border-radius: 8px
+}
+
+.button {
+    display: inline-block;
+    background: #0758b8;
+    border: 1px solid #49caff;
+    border-radius: 8px;
+    padding: 10px 18px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px
+}
+
+.units {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 10px
+}
+
+.units a {
+    padding: 15px;
+    border: 1px solid #1687cc;
+    border-radius: 9px;
+    background: #102b47;
+    text-decoration: none;
+    color: white
+}
+
+.units strong {
+    display: block;
+    color: #ffce27;
+    font-size: 25px
+}
+
+figure {
+    margin: 0
+}
+
+figure img {
+    width: 100%;
+    border-radius: 8px;
+    display: block
+}
+
+figcaption {
+    font-size: 14px;
+    color: #b7cce0;
+    margin-top: 8px
+}
+
+pre {
+    overflow: auto;
+    background: #050d17;
+    padding: 16px;
+    border-radius: 8px;
+    color: #a4e7ff
+}
+
+dl {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 6px 12px;
+    font-size: 14px
+}
+
+dt {
+    font-weight: bold
+}
+
+dd {
+    margin: 0
+}
+
+footer {
+    border-top: 2px solid #00baff;
+    padding: 20px 0;
+    overflow-wrap: anywhere
+}
+
+.split {
+    display: grid;
+    grid-template-columns: 1fr 150px;
+    gap: 20px;
+    align-items: center
+}
+
+.tag {
+    color: #ffce27
+}
+
+@media(max-width:1000px) {
+    .hero {
+        grid-template-columns: 140px 1fr
+    }
+
+    .hero .vet {
+        grid-column: 1/-1
+    }
+}
+
+@media(max-width:700px) {
+    aside {
+        position: static;
+        width: auto
+    }
+
+    aside img {
+        width: 90px
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 8px
+    }
+
+    main {
+        margin: 0;
+        padding: 16px
+    }
+
+    .hero {
+        grid-template-columns: 90px 1fr
+    }
+
+    .panel,
+    .card {
+        padding: 14px
+    }
+
+    .split {
+        grid-template-columns: 1fr
+    }
+
+    .split img {
+        max-width: 100px
+    }
+
+    dl {
+        display: block
+    }
+
+    dd {
+        margin-bottom: 8px
+    }
+}
+
+/* TARJETA GIRATORIA */
+
+.flip-card {
+    width: 100%;
+    max-width: 400px;
+    height: 420px;
+    perspective: 1000px;
+    margin: auto;
+}
+
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+}
+
+.flip-card-front img,
+.flip-card-back img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.flip-card-back {
+    transform: rotateY(180deg);
+}

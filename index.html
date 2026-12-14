@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Portafolio académico | Programación II</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+/* Nueva distribución de la portada */
+.portada {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 34%);
+    grid-template-rows: auto 1fr;
+    gap: 24px;
+    align-items: stretch;
+}
+.portada > header { grid-column: 1; grid-row: 1; }
+.portada > .hero {
+    grid-column: 1;
+    grid-row: 2;
+    display: block;
+    margin: 0;
+    min-width: 0;
+}
+.portada .hero h2 { text-align: center; }
+.portada > .flip-card {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    min-height: 480px;
+    margin: 0;
+}
+.portada .flip-card-front img,
+.portada .flip-card-back img { object-fit: contain; }
+@media (max-width: 1000px) {
+    .portada { grid-template-columns: minmax(0, 1fr) minmax(0, 38%); gap: 16px; }
+}
+@media (max-width: 700px) {
+    .portada { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; }
+    .portada > header, .portada > .hero, .portada > .flip-card {
+        grid-column: 1; grid-row: auto;
+    }
+    .portada > .flip-card { height: 420px; min-height: 0; max-width: 400px; margin: auto; }
+}
+/* Evidencias de sustentación */
+.sustentacion-visual {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px;align-items:center;}
+.sustentacion-visual figure {margin:0;min-width:0;}
+.sustentacion-visual img {display:block;width:100%;height:auto;object-fit:contain;}
+.galeria-vet {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:stretch;}
+.galeria-vet img {height:clamp(100px,13vw,210px);object-fit:contain;}
+.pose-seccion {display:grid;grid-template-columns:minmax(0,1fr) minmax(90px,150px);gap:20px;align-items:center;}
+.pose-seccion > img {width:100%;height:190px;object-fit:contain;}
+@media(max-width:900px){.sustentacion-visual{grid-template-columns:1fr;}.galeria-vet img{height:auto;max-height:240px;}}
+@media(max-width:500px){.galeria-vet,.pose-seccion{grid-template-columns:1fr;}}
+</style>
+</head>
+
+<body>
+    <aside><img src="imagenes/itse.webp" alt="ITSE">
+        <nav><a href="#inicio">⌂ Inicio</a><a href="#introduccion">Introducción</a><a href="#unidades">Unidades de
+                aprendizaje</a><a href="#practicas">Prácticas y actividades</a><a href="#vetcare">Proyecto final ·
+                VetCare</a><a href="#reflexion">Autoevaluación</a><a href="#recursos">Recursos</a><a
+                href="#contacto">Contacto</a></nav><img src="imagenes/pose_saludo.png" alt="Personaje saludando">
+    </aside>
+    <main>
+        <div class="portada">
+        <header id="inicio"><span class="eyebrow">ITSE · ESCUELA DE INNOVACIÓN DIGITAL</span>
+            <h1>Portafolio académico<br>Programación II <span style="color:#00baff">&lt;/&gt;</span></h1>
+            <p>III Cuatrimestre · 2026 | Técnico en Desarrollo de Software</p>
+        </header>
+        <section class="hero">
+
+            <div>
+                <h1>¡Bienvenido!</h1>
+                <p>Este portafolio reúne mi proceso de aprendizaje, actividades y participación en el proyecto final de
+                    Programación II.</p>
+                <div class="panel">
+                    <h3>Datos generales</h3>
+                    <dl>
+                        <dt>Estudiante</dt>
+                        <dd>Manuel Vásquez</dd>
+                        <dt>Grupo</dt>
+                        <dd>D-DS-3-1</dd>
+                        <dt>Profesor</dt>
+                        <dd>Joel Guerrero</dd>
+                        <dt>Institución</dt>
+                        <dd>ITSE</dd>
+                        <dt>Período</dt>
+                        <dd>III Cuatrimestre, 2026</dd>
+                    </dl>
+                </div>
+            </div>
+        </section>
+            <div class="flip-card">
+                <div class="flip-card-inner">
+
+                    <div class="flip-card-front">
+                        <img src="imagenes/Foto_Frontal.jpg" alt="Fotografía frontal">
+                    </div>
+
+                    <div class="flip-card-back">
+                        <img src="imagenes/Foto_posterior.png" alt="Fotografía posterior">
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <section id="unidades">
+            <h2>Unidades de aprendizaje</h2>
+            <div class="units">
+                <a href="#u1"><strong>01</strong>Fundamentos</a><a href="#u2"><strong>02</strong>Arreglos y
+                    colecciones</a><a href="#u3"><strong>03</strong>POO I</a><a href="#u4"><strong>04</strong>POO
+                    II</a><a href="#u5"><strong>05</strong>Excepciones</a><a
+                    href="#u6"><strong>06</strong>Persistencia</a><a href="#u7"><strong>07</strong>Inicio de sesión</a>
+            </div>
+        </section>
+        <section id="introduccion">
+            <h2>Introducción</h2>
+<div class="pose-seccion"><div>
+            <p>Durante el cuatrimestre, la metodología estuvo orientada a un proyecto integrador. VetCare permitió
+                abordar programación orientada a objetos, bases de datos, control de versiones, documentación y pruebas.
+                Mi objetivo es documentar lo trabajado y reconocer los conocimientos que debo fortalecer.</p>
+        </div><img src="imagenes/pose_explicacion.png" alt="Personaje ilustrado"></div>
+</section>
+        <section>
+            <h2>Evidencias por unidad</h2>
+            <div class="grid">
+                <article class="card" id="u1">
+                    <h3>01 · Fundamentos</h3>
+                    <p>Variables, tipos de datos y estructuras de control. La fotografía de clase muestra una condición
+                        sobre la edad.</p>
+                    <figure><a href="imagenes/condicional.webp"><img loading="lazy" src="imagenes/condicional.webp"
+                                alt="Evidencia de Fundamentos"></a></figure>
+                </article>
+                <article class="card" id="u2">
+                    <h3>02 · Arreglos y colecciones</h3>
+                    <p>List, Map y Set permiten organizar datos. En VetCare se manejan listados de mascotas y citas.</p>
+                </article>
+                <article class="card" id="u3">
+                    <h3>03 · POO I</h3>
+                    <p>Clases, objetos, atributos, métodos y encapsulamiento. Entidades del proyecto: Owner, Pet,
+                        Appointment y User.</p>
+                </article>
+                <article class="card" id="u4">
+                    <h3>04 · POO II</h3>
+                    <p>Herencia, polimorfismo, interfaces y patrones de diseño. El proyecto plantea Singleton,
+                        Repository y Strategy.</p>
+                </article>
+                <article class="card" id="u5">
+                    <h3>05 · Excepciones</h3>
+                    <p>Capturar errores permite presentar mensajes comprensibles al usuario. AppConfig verifica que
+                        existan las variables requeridas.</p>
+                    <figure><a href="imagenes/codigo.webp"><img loading="lazy" src="imagenes/codigo.webp"
+                                alt="Evidencia de Excepciones"></a></figure>
+                </article>
+                <article class="card" id="u6">
+                    <h3>06 · Persistencia</h3>
+                    <p>JDBC comunica Java con PostgreSQL. Supabase proporciona servicios de base de datos y
+                        autenticación.</p>
+                </article>
+                <article class="card" id="u7">
+                    <h3>07 · Proyecto integrador</h3>
+                    <p>Arquitectura por capas, colaboración, documentación, compilación y pruebas.</p>
+                    <figure class="card"><a href="imagenes/login.webp"><img src="imagenes/login.webp"
+                            alt="Inicio de sesión"></a>
+                </article>
+            </div>
+        </section>
+        <section id="practicas">
+            <h2>Prácticas y actividades</h2>
+            <div class="grid">
+                <article class="card">
+                    <h3>Control de versiones</h3><img style="width:100%" src="imagenes/git.webp"
+                        alt="Comandos Git en el tablero">
+                    <pre>git add .
+git commit -m "Mensaje"
+git push</pre>
+                    <p>Preparar, registrar y enviar cambios al repositorio.</p>
+                </article>
+                <article class="card">
+                    <h3>Permisos del repositorio</h3><img style="width:100%" src="imagenes/permisos.webp"
+                        alt="Error 403 de Git">
+                    <p>Evidencia de un problema de autorización al enviar cambios. No se atribuye su resolución al
+                        autor.</p>
+                </article>
+                <article class="card">
+                    <h3>Documentación técnica</h3><img style="width:100%" src="imagenes/diagramas.webp"
+                        alt="Diagramas en el tablero">
+                    <p>Diagramas de flujo, UML, clases, casos de uso, secuencia y entidad-relación.</p>
+                </article>
+            </div>
+        </section>
+        <section id="vetcare">
+            <h2>Proyecto final · VetCare Panamá</h2>
+            <div class="panel vet">
+                <h3>Problema y solución</h3>
+                <p>Centralizar registros de propietarios, mascotas, citas y servicios de una clínica veterinaria
+                    ficticia, con acceso según el rol del usuario.</p>
+                <p><strong>Tecnologías:</strong> Java 25 · JavaFX · FXML · CSS · Maven · JDBC · PostgreSQL · Supabase ·
+                    Git · GitHub · Jira · JUnit.</p>
+                <h3>Arquitectura</h3>
+                <pre>Interfaz gráfica → Servicios → Repositorios → JDBC → PostgreSQL</pre>
+                <p>Los roles previstos son administrador, recepcionista y veterinario. Las siguientes capturas
+                    documentan el rol veterinario presentado en la sustentación.</p>
+            </div>
+            <article class="panel" style="margin-top:16px">
+                <h3>Mi participación individual</h3>
+                <p>Configuré el entorno local, cloné el repositorio, identifiqué siete errores de compilación e integré
+                    componentes existentes de otras ramas. Realicé dos commits, una solicitud de integración y registré
+                    actividades de calidad y documentación en Jira (VC-9).</p>
+                <pre>dcb443e — Integración de componentes visuales
+52242ff — Integración del controlador de login
+mvn clean compile — BUILD SUCCESS
+mvn "-Dtest=DatabaseConnectionTest" test
+1 prueba, 0 fallos, 0 errores</pre>
+                <p>La prueba verificó la conexión a PostgreSQL, no todos los procesos de autenticación. Mi contribución
+                    fue de integración y verificación, no de autoría de todo el código.</p><a class="button"
+                    href="https://github.com/ArturoVarona/vetcare">Repositorio</a> <a class="button"
+                    href="https://github.com/ArturoVarona/vetcare/pull/5">Pull Request #5</a>
+            </article>
+            <article class="panel" style="margin-top:16px">
+                <h3>Sustentación final · 11 de diciembre de 2026</h3>
+                <div class="sustentacion-visual">
+                    <figure><img src="imagenes/equipo.webp" alt="Fotografía grupal de la sustentación">
+                        <figcaption>Presentación grupal de VetCare en el ITSE.</figcaption>
+                    </figure>
+<div class="galeria-vet">
+                <figure class="card"><a href="imagenes/login.webp"><img src="imagenes/login.webp"
+                            alt="Inicio de sesión"></a>
+                    <figcaption>Inicio de sesión (correo de acceso oculto).</figcaption>
+                </figure>
+                <figure class="card"><a href="imagenes/citas.webp"><img src="imagenes/citas.webp" alt="Citas"></a>
+                    <figcaption>Gestión de citas y cobros.</figcaption>
+                </figure>
+                <figure class="card"><a href="imagenes/mascotas.webp"><img src="imagenes/mascotas.webp"
+                            alt="Mascotas"></a>
+                    <figcaption>Registro y gestión de mascotas.</figcaption>
+                </figure>
+                <figure class="card"><a href="imagenes/servicios.webp"><img src="imagenes/servicios.webp"
+                            alt="Servicios"></a>
+                    <figcaption>Servicios y precios.</figcaption>
+                </figure>
+            </div>
+                </div>
+            </article>
+        </section>
+        <section id="reflexion">
+            <h2>Autoevaluación y reflexión</h2>
+            <div class="panel split">
+                <div>
+                    <p>El proyecto me permitió conocer herramientas de desarrollo colaborativo, control de versiones,
+                        integración y conexión a bases de datos. Enfrenté dificultades al comprender la estructura del
+                        código y configurar el entorno.</p>
+                    <p>La sustentación me permitió identificar la diferencia entre conseguir que una aplicación funcione
+                        y comprender su funcionamiento interno. Necesito fortalecer Java, programación orientada a
+                        objetos, arquitectura y manejo de excepciones para mejorar mi autonomía profesional.</p>
+                </div><img class="avatar" src="imagenes/pose_idea.png" alt="Personaje reflexionando">
+            </div>
+        </section>
+        <section id="recursos">
+            <h2>Recursos y bibliografía</h2>
+<div class="pose-seccion"><div>
+            <div class="panel">
+                <p>Material académico: guía de proyectos Java, documentación técnica de VetCare, guías de las cuatro
+                    fases, guía Git y guía de portafolios del profesor.</p>
+                <p>Documentación complementaria: <a href="https://dev.java/">Java</a> · <a
+                        href="https://openjfx.io/">JavaFX</a> · <a href="https://maven.apache.org/">Maven</a> · <a
+                        href="https://git-scm.com/doc">Git</a> · <a href="https://supabase.com/docs">Supabase</a> · <a
+                        href="https://www.postgresql.org/docs/">PostgreSQL</a>.</p><a href="mockup.png">Ver mockup del
+                    diseño</a>
+            </div>
+        </div><img src="imagenes/pose_celebracion.png" alt="Personaje ilustrado"></div>
+</section>
+        <footer id="contacto">
+            <h2>Contacto</h2>
+            <p>Manuel Vásquez · ITSE · Desarrollo de Software</p><a
+                href="mailto:manuel.vasquez8796@itse.ac.pa">manuel.vasquez8796@itse.ac.pa</a> · <a
+                href="mailto:m.vasquez.gz18@gmail.com">m.vasquez.gz18@gmail.com</a> · <a
+                href="https://github.com/Manuel-Vasquez-18">GitHub</a>
+            <p>© 2026 · Portafolio académico</p>
+        </footer>
+    </main>
+</body>
+</html>
